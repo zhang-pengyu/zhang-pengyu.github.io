@@ -93,7 +93,7 @@
 
 ## 发布与回退
 
-本人已于 2026-12-07 确认发布，正式地址为 https://zhang-pengyu.github.io/ 。本地文件夹不会自动发布，也没有自动 push 或 deploy 脚本。
+本人已于 2026-12-07 确认发布，正式地址为 https://pengyuzhang.me/ 。本地文件夹不会自动发布，也没有自动 push 或 deploy 脚本。
 
 确认设计和内容后，可让 Codex 将这份静态网站更新到指定仓库，等待 Pages 部署并验证在线页面。正式发布前应确认域名，更新 `base_url`，并在希望搜索引擎收录时将 `indexing` 设为 true；该字段本身不会开启或关闭 GitHub Pages。
 

@@ -1,6 +1,6 @@
 # Local review workflow
 
-The owner explicitly approved publication on 2026-12-07. Publish the reviewed version to https://zhang-pengyu.github.io/ . Future edits still require local review and publication authorization.
+The owner explicitly approved publication on 2026-12-07. Publish the reviewed version to https://pengyuzhang.me/ . Future edits still require local review and publication authorization.
 
 The owner requires local preview and explicit approval of both design and content before publication. Keep online content offline until that approval. Do not push to main, deploy or change DNS as part of routine content updates.
 
