@@ -1,0 +1,322 @@
+[
+  {
+    "id": "sam-i2vpp",
+    "title": "SAM-I2V++: Efficiently Upgrading SAM for Promptable Video Segmentation",
+    "authors": "Haiyang Mei, Pengyu Zhang, Mike Zheng Shou",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "abbr": "TPAMI",
+    "year": 2026,
+    "details": "48(4): 4878–4895",
+    "links": {
+      "Paper": "https://doi.org/10.1109/TPAMI.2025.3648863",
+      "Code": "https://github.com/showlab/SAM-I2VPP"
+    },
+    "summary": "TL;DR: A training-efficient upgrade of SAM for promptable video segmentation, achieving over 93% of SAM 2.1’s performance at just 0.2% of its training cost.",
+    "topics": [
+      "segmentation"
+    ],
+    "image": "assets/papers/sam-i2vpp-figure.png",
+    "summary_emphasis": [
+      "over 93%",
+      "0.2% of its training cost"
+    ]
+  },
+  {
+    "id": "motion",
+    "title": "Motion-guided Visual Tracking",
+    "authors": "Pengyu Zhang, Simiao Lai, Dong Wang, Huchuan Lu",
+    "venue": "Machine Intelligence Research",
+    "abbr": "MIR",
+    "year": 2025,
+    "details": "22(5): 983–998",
+    "links": {
+      "Paper": "https://link.springer.com/article/10.1007/s11633-023-1477-x"
+    },
+    "summary": "TL;DR: Separate modeling of camera and object motion provides auxiliary cues that can be integrated into a wide range of trackers for robust visual tracking under occlusion and rapid displacement.",
+    "topics": [
+      "tracking"
+    ],
+    "image": "assets/papers/motion-figure.png",
+    "summary_emphasis": [
+      "camera and object motion",
+      "a wide range of trackers"
+    ]
+  },
+  {
+    "id": "unfolding",
+    "title": "Event-Assisted Recurrent Network for Arbitrary-Temporal-Scale Blurry Image Unfolding",
+    "authors": "Pengyu Zhang, Hao Ju, Weihua He, Yaoyuan Wang, Ziyang Zhang, Shengming Li, Dong Wang, Huchuan Lu, Xu Jia",
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+    "abbr": "TNNLS",
+    "year": 2025,
+    "details": "36(7): 11977–11988",
+    "links": {
+      "Paper": "https://doi.org/10.1109/TNNLS.2024.3459969"
+    },
+    "summary": "TL;DR: A single event-assisted model reconstructs sharp image sequences at arbitrary temporal scales, enabling recovery of latent frames at flexible time points from images with varying degrees of blur.",
+    "topics": [
+      "events"
+    ],
+    "image": "assets/papers/unfolding-figure.png",
+    "summary_emphasis": [
+      "A single event-assisted model",
+      "arbitrary temporal scales"
+    ]
+  },
+  {
+    "id": "scga",
+    "title": "Selective Consistency Gradient Attack: Resolving Multi-Target Gradient Conflicts in Object Detection",
+    "authors": "Dong Huang, Tianrun Jia, Pengyu Zhang*, Ruihang Ji, Shuzhi Sam Ge",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+    "abbr": "ICASSP",
+    "year": 2025,
+    "details": "1–5",
+    "links": {
+      "Paper": "https://doi.org/10.1109/ICASSP49660.2025.10888709"
+    },
+    "summary": "TL;DR: A selective consistency gradient attack addresses conflicting gradients across multiple targets to improve adversarial attacks on object detectors.",
+    "topics": [
+      "robustness"
+    ],
+    "image": "assets/papers/scga.svg",
+    "summary_emphasis": [
+      "conflicting gradients",
+      "multiple targets"
+    ]
+  },
+  {
+    "id": "sam-i2v",
+    "title": "SAM-I2V: Upgrading SAM to Support Promptable Video Segmentation with Less than 0.2% Training Cost",
+    "authors": "Haiyang Mei, Pengyu Zhang, Mike Zheng Shou",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "abbr": "CVPR",
+    "year": 2025,
+    "details": "3417–3426",
+    "links": {
+      "Paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Mei_SAM-I2V_Upgrading_SAM_to_Support_Promptable_Video_Segmentation_with_Less_CVPR_2025_paper.html",
+      "Code": "https://github.com/showlab/SAM-I2V"
+    },
+    "summary": "TL;DR: Image-based SAM is extended to promptable video segmentation with only 0.2% of SAM 2’s training cost.",
+    "topics": [
+      "segmentation"
+    ],
+    "image": "assets/papers/sam-i2v-figure.png",
+    "summary_emphasis": [
+      "promptable video segmentation",
+      "0.2% of SAM 2’s training cost"
+    ]
+  },
+  {
+    "id": "blurriness",
+    "title": "Event-Assisted Blurriness Representation Learning for Blurry Image Unfolding",
+    "authors": "Pengyu Zhang, Hao Ju, Lei Yu, Weihua He, Yaoyuan Wang, Ziyang Zhang, Qi Xu, Shengming Li, Dong Wang, Huchuan Lu, Xu Jia",
+    "venue": "IEEE Transactions on Image Processing",
+    "abbr": "TIP",
+    "year": 2024,
+    "details": "33: 5824–5836",
+    "links": {
+      "Paper": "https://doi.org/10.1109/TIP.2024.3468023"
+    },
+    "summary": "TL;DR: Learning event-assisted blurriness representations guides the recovery of latent sharp frames from a single blurry image.",
+    "topics": [
+      "events"
+    ],
+    "image": "assets/papers/blurriness-figure.png",
+    "summary_emphasis": [
+      "blurriness representations",
+      "latent sharp frames"
+    ]
+  },
+  {
+    "id": "evsign",
+    "title": "EvSign: Sign Language Recognition and Translation with Streaming Events",
+    "authors": "Pengyu Zhang, Hao Yin, Zeren Wang, Wenyue Chen, Shengming Li, Dong Wang, Huchuan Lu, Xu Jia",
+    "venue": "European Conference on Computer Vision",
+    "abbr": "ECCV",
+    "year": 2024,
+    "details": "335–351",
+    "links": {
+      "Paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00799.pdf",
+      "Project": "https://zhang-pengyu.github.io/EVSign/",
+      "Code": "https://github.com/zhang-pengyu/EVSign"
+    },
+    "summary": "TL;DR: The first event-based benchmark for continuous Chinese sign language recognition and translation is paired with an efficient Transformer framework that achieves competitive performance at just 0.34% of the FLOPs of the compared RGB-based methods.",
+    "topics": [
+      "events"
+    ],
+    "image": "assets/papers/evsign-figure.png",
+    "summary_emphasis": [
+      "first event-based benchmark",
+      "0.34% of the FLOPs"
+    ]
+  },
+  {
+    "id": "survey",
+    "title": "Multi-modal Visual Tracking: Review and Experimental Comparison",
+    "authors": "Pengyu Zhang, Dong Wang, Huchuan Lu",
+    "venue": "Computational Visual Media",
+    "abbr": "CVM",
+    "year": 2024,
+    "details": "10(2): 193–214",
+    "links": {
+      "Paper": "https://link.springer.com/article/10.1007/s41095-023-0345-5",
+      "Project": "https://github.com/zhang-pengyu/Multimodal-Tracking-Survey"
+    },
+    "summary": "TL;DR: A systematic review and experimental comparison of RGB-D and RGB-T tracking organizes existing methods, benchmarks, challenges, and future research directions.",
+    "topics": [
+      "tracking"
+    ],
+    "image": "assets/papers/survey-figure.png",
+    "summary_emphasis": [
+      "systematic review and experimental comparison",
+      "RGB-D and RGB-T tracking"
+    ]
+  },
+  {
+    "id": "srrt",
+    "title": "SRRT: Exploring Search Region Regulation for Visual Object Tracking",
+    "authors": "Jiawen Zhu, Xin Chen, Pengyu Zhang, Xinying Wang, Dong Wang, Wenda Zhao, Huchuan Lu",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "abbr": "TCSVT",
+    "year": 2024,
+    "details": "34(11): 10551–10563",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2207.04438"
+    },
+    "summary": "TL;DR: Dynamically regulating the search region helps visual trackers accommodate fast target motion while limiting interference from surrounding distractors.",
+    "topics": [
+      "tracking"
+    ],
+    "image": "assets/papers/srrt-figure.png",
+    "summary_emphasis": [
+      "Dynamically regulating the search region",
+      "fast target motion"
+    ]
+  },
+  {
+    "id": "meta",
+    "title": "Robust Online Tracking With Meta-Updater",
+    "authors": "Jie Zhao, Kenan Dai, Pengyu Zhang, Dong Wang, Huchuan Lu",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "abbr": "TPAMI",
+    "year": 2023,
+    "details": "45(5): 6168–6182",
+    "links": {
+      "Paper": "https://ieeexplore.ieee.org/document/9870567",
+      "Code": "https://github.com/zj5559/Meta-Updater"
+    },
+    "summary": "TL;DR: A learned update controller integrates geometric, discriminative, and appearance cues over time to decide when an online tracker should update its model.",
+    "topics": [
+      "tracking"
+    ],
+    "image": "assets/papers/meta-figure.png",
+    "summary_emphasis": [
+      "learned update controller",
+      "when an online tracker should update"
+    ]
+  },
+  {
+    "id": "annotation",
+    "title": "轻量化Transformer目标跟踪数据标注算法",
+    "authors": "赵洁，袁永胜，张鹏宇，王栋",
+    "venue": "中国图象图形学报",
+    "abbr": "JIG",
+    "year": 2023,
+    "details": "28(10): 3176–3190",
+    "links": {},
+    "summary": "TL;DR: A lightweight Transformer evaluates and refines bidirectional tracking results to generate accurate video annotations while reducing manual labeling effort.",
+    "topics": [
+      "tracking"
+    ],
+    "image": "assets/papers/annotation-figure.png",
+    "summary_emphasis": [
+      "lightweight Transformer",
+      "reducing manual labeling effort"
+    ]
+  },
+  {
+    "id": "vtuav",
+    "title": "Visible-Thermal UAV Tracking: A Large-Scale Benchmark and New Baseline",
+    "authors": "Pengyu Zhang, Jie Zhao, Dong Wang, Huchuan Lu, Xiang Ruan",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "abbr": "CVPR",
+    "year": 2022,
+    "details": "8886–8895",
+    "links": {
+      "Paper": "https://openaccess.thecvf.com/content/CVPR2022/html/Zhang_Visible-Thermal_UAV_Tracking_A_Large-Scale_Benchmark_and_New_Baseline_CVPR_2022_paper.html",
+      "Project": "https://zhang-pengyu.github.io/DUT-VTUAV/"
+    },
+    "summary": "TL;DR: A large-scale visible-thermal (RGB-T) UAV tracking benchmark and a multimodal baseline support the development and evaluation of robust RGB-T tracking and segmentation methods.",
+    "topics": [
+      "tracking"
+    ],
+    "image": "assets/papers/vtuav-figure.png",
+    "summary_emphasis": [
+      "large-scale visible-thermal (RGB-T) UAV tracking benchmark",
+      "tracking and segmentation"
+    ]
+  },
+  {
+    "id": "adrnet",
+    "title": "Learning Adaptive Attribute-Driven Representation for Real-Time RGB-T Tracking",
+    "authors": "Pengyu Zhang, Dong Wang, Huchuan Lu, Xiaoyun Yang",
+    "venue": "International Journal of Computer Vision",
+    "abbr": "IJCV",
+    "year": 2021,
+    "details": "129(9): 2714–2729",
+    "links": {
+      "Paper": "https://link.springer.com/article/10.1007/s11263-021-01495-3",
+      "Code": "https://github.com/zhang-pengyu/ADRNet"
+    },
+    "summary": "TL;DR: Attribute-specific representations and adaptive feature aggregation address shared and modality-specific challenges for robust RGB-T tracking in real time.",
+    "topics": [
+      "tracking"
+    ],
+    "image": "assets/papers/adrnet-figure.png",
+    "summary_emphasis": [
+      "Attribute-specific representations",
+      "in real time"
+    ]
+  },
+  {
+    "id": "jmmac",
+    "title": "Jointly Modeling Motion and Appearance Cues for Robust RGB-T Tracking",
+    "authors": "Pengyu Zhang, Jie Zhao, Chunjuan Bo, Dong Wang, Huchuan Lu, Xiaoyun Yang",
+    "venue": "IEEE Transactions on Image Processing",
+    "abbr": "TIP",
+    "year": 2021,
+    "details": "30: 3335–3347",
+    "links": {
+      "Paper": "https://ieeexplore.ieee.org/document/9364880",
+      "Code": "https://github.com/zhang-pengyu/JMMAC"
+    },
+    "summary": "TL;DR: Adaptive RGB-thermal appearance fusion and complementary camera and target motion modeling enable robust tracking when appearance cues become unreliable, with JMMAC ranking first on the public datasets of the VOT-RGBT 2019 and 2020 challenges.",
+    "topics": [
+      "tracking"
+    ],
+    "image": "assets/papers/jmmac-figure.png",
+    "summary_emphasis": [
+      "appearance fusion",
+      "ranking first on the public datasets"
+    ]
+  },
+  {
+    "id": "fosr",
+    "title": "Fast and Object-Adaptive Spatial Regularization for Correlation Filters Based Tracking",
+    "authors": "Pengyu Zhang, Qing Guo, Wei Feng",
+    "venue": "Neurocomputing",
+    "abbr": "NC",
+    "year": 2019,
+    "details": "337: 129–143",
+    "links": {},
+    "summary": "TL;DR: Efficient optimization in the spatial and frequency domains and learned object-adaptive spatial regularization improve the speed and discriminative capability of correlation-filter-based visual trackers.",
+    "topics": [
+      "tracking"
+    ],
+    "image": "assets/papers/fosr.svg",
+    "summary_emphasis": [
+      "object-adaptive spatial regularization",
+      "speed and discriminative capability"
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "category": "Workshop Organization",
+    "items": [
+      {
+        "date": "ICCV 2025",
+        "text": "1st Workshop on Reliable and Interactable World Models (RIWM).",
+        "links": {
+          "Website": "https://riwm-2025.github.io/RIWM-2025/"
+        },
+        "emphasis": [
+          "Reliable and Interactable World Models (RIWM)"
+        ]
+      },
+      {
+        "date": "RISEx 2025",
+        "text": "Multi-Modal UAV Vision: Robust Tracking and Segmentation in the Wild.",
+        "links": {
+          "Website": "https://sites.google.com/view/mtsuav"
+        },
+        "emphasis": [
+          "Multi-Modal UAV Vision"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Invited Talks",
+    "items": [
+      {
+        "date": "Jun 2024",
+        "text": "Event-based Vision: Techniques and Applications. IEEE CAI doctoral forum, Singapore.",
+        "links": {}
+      },
+      {
+        "date": "Nov 2023",
+        "text": "Multimodal Video Perception. 1st Shandong Computer Vision Conference, Jinan.",
+        "links": {}
+      },
+      {
+        "date": "Oct 2022",
+        "text": "RGBT Visual Tracking: Algorithms and Evaluation. Journal of Image and Graphics Graduate Academic Forum, online.",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "category": "Teaching",
+    "items": [
+      {
+        "date": "Winter 2026",
+        "text": "Guest lecture, ECE740-B04: Advanced Topics in Signal and Image Processing, University of Alberta.",
+        "links": {}
+      },
+      {
+        "date": "Fall 2025",
+        "text": "Guest lecture, ECE740-A11: 3D Digital Characters: Capturing, Modelling, Analysis and Applications, University of Alberta.",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "category": "Editorial Service",
+    "items": [
+      {
+        "date": "Guest Editor",
+        "text": "Electronics special issue: Advanced Techniques and Applications of Visual Object Tracking.",
+        "links": {}
+      }
+    ]
+  }
+]

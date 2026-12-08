@@ -1,0 +1,32 @@
+[
+  {
+    "id": "vtuav",
+    "title": "VTUAV Dataset",
+    "description": "A visible-thermal UAV tracking benchmark with 500 sequences and 1.7 million high-resolution frame pairs.",
+    "image": "assets/papers/vtuav.png",
+    "links": {
+      "Dataset & Project": "https://zhang-pengyu.github.io/DUT-VTUAV/",
+      "Paper": "https://openaccess.thecvf.com/content/CVPR2022/papers/Zhang_Visible-Thermal_UAV_Tracking_A_Large-Scale_Benchmark_and_New_Baseline_CVPR_2022_paper.pdf"
+    }
+  },
+  {
+    "id": "evsign",
+    "title": "EvSign Dataset",
+    "description": "An event-based benchmark for continuous sign language recognition and translation, with gloss and spoken-language annotations.",
+    "image": "assets/papers/evsign.png",
+    "links": {
+      "Dataset & Project": "https://zhang-pengyu.github.io/EVSign/",
+      "Repository": "https://github.com/zhang-pengyu/EVSign"
+    }
+  },
+  {
+    "id": "survey",
+    "title": "Multimodal Tracking Survey",
+    "description": "Multi-modal Visual Tracking: Review and Experimental Comparison. A review and resource collection for RGB-D and RGB-T tracking.",
+    "image": "",
+    "links": {
+      "Paper": "https://link.springer.com/article/10.1007/s41095-023-0345-5",
+      "Repository": "https://github.com/zhang-pengyu/Multimodal-Tracking-Survey"
+    }
+  }
+]

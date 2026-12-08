@@ -1,0 +1,40 @@
+[
+  {
+    "id": "video-perception",
+    "label": "Video Perception",
+    "children": [
+      "tracking",
+      "segmentation"
+    ]
+  },
+  {
+    "id": "tracking",
+    "label": "Visual Tracking"
+  },
+  {
+    "id": "segmentation",
+    "label": "Video Segmentation"
+  },
+  {
+    "id": "bio-inspired-vision",
+    "label": "Bio-inspired Vision",
+    "children": [
+      "events"
+    ]
+  },
+  {
+    "id": "events",
+    "label": "Event-based Vision"
+  },
+  {
+    "id": "robustness",
+    "label": "Adversarial Robustness",
+    "hidden": true
+  },
+  {
+    "id": "preprints",
+    "label": "Preprints",
+    "show": true,
+    "show_empty": true
+  }
+]

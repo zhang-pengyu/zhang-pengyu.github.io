@@ -1,0 +1,80 @@
+[
+  {
+    "date": "Apr 2026",
+    "text": "SAM-I2V++ is published in IEEE TPAMI.",
+    "links": {
+      "Code and models": "https://github.com/showlab/SAM-I2VPP"
+    },
+    "emphasis": [
+      "SAM-I2V++",
+      "IEEE TPAMI"
+    ]
+  },
+  {
+    "date": "Nov 2025",
+    "text": "Co-organized Multi-Modal UAV Vision: Robust Tracking and Segmentation in the Wild at RISEx.",
+    "links": {
+      "Workshop page": "https://sites.google.com/view/mtsuav"
+    },
+    "emphasis": [
+      "Multi-Modal UAV Vision",
+      "RISEx"
+    ]
+  },
+  {
+    "date": "Oct 2025",
+    "text": "Co-organized the RIWM workshop at ICCV.",
+    "links": {
+      "Workshop page": "https://riwm-2025.github.io/RIWM-2025/"
+    },
+    "emphasis": [
+      "RIWM workshop",
+      "ICCV"
+    ]
+  },
+  {
+    "date": "Jul 2025",
+    "text": "Our work on event-assisted image unfolding is published in IEEE TNNLS.",
+    "links": {
+      "Paper": "https://doi.org/10.1109/TNNLS.2024.3459969"
+    },
+    "emphasis": [
+      "IEEE TNNLS"
+    ]
+  },
+  {
+    "date": "Jun 2025",
+    "text": "SAM-I2V appeared at CVPR.",
+    "links": {
+      "Code and models": "https://github.com/showlab/SAM-I2V"
+    },
+    "emphasis": [
+      "SAM-I2V",
+      "CVPR"
+    ]
+  },
+  {
+    "date": "Jun 2025",
+    "text": "Received the 2024 Liaoning Provincial Outstanding Doctoral Dissertation Award.",
+    "links": {},
+    "emphasis": [
+      "2024 Liaoning Provincial Outstanding Doctoral Dissertation Award"
+    ]
+  },
+  {
+    "date": "Mar 2025",
+    "text": "Joined the University of Alberta as a postdoctoral researcher.",
+    "links": {}
+  },
+  {
+    "date": "2024",
+    "text": "EvSign appeared at ECCV.",
+    "links": {
+      "Project": "https://zhang-pengyu.github.io/EVSign/"
+    },
+    "emphasis": [
+      "EvSign",
+      "ECCV"
+    ]
+  }
+]

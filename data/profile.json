@@ -1,0 +1,97 @@
+{
+  "name": "Pengyu Zhang",
+  "chinese_name": "张鹏宇",
+  "title": "Postdoctoral Researcher",
+  "affiliation": "University of Alberta",
+  "affiliation_url": "https://www.ualberta.ca/",
+  "department": "Department of Electrical and Computer Engineering",
+  "photo": "assets/portrait.webp",
+  "updated": "2026-12-07",
+  "base_url": "https://zhang-pengyu.github.io/",
+  "indexing": true,
+  "bio": [
+    "I am a postdoctoral researcher in the Vision and Learning Lab, Department of Electrical and Computer Engineering, University of Alberta, working with Prof. Li Cheng since March 2025. Previously, I was a research fellow in the Material Robotics Lab at the National University of Singapore (December 2023–March 2025), supervised by Prof. Shuzhi Sam Ge.",
+    "I received my Ph.D. in Signal and Information Processing from Dalian University of Technology in 2023, advised by Prof. Huchuan Lu in the Intelligent Image Analysis and Understanding (IIAU) Lab. Before that, I received my M.Eng. in Computer Science and Technology from Tianjin University in 2019, advised by Prof. Wei Feng."
+  ],
+  "links": {
+    "Email": "mailto:pz9@ualberta.ca",
+    "Google Scholar": "https://scholar.google.ca/citations?hl=en&user=Crwb9IgAAAAJ&view_op=list_works",
+    "GitHub": "https://github.com/zhang-pengyu",
+    "LinkedIn": "https://www.linkedin.com/in/pengyuzhang-cs/",
+    "CV": "cv/"
+  },
+  "appointments": [
+    {
+      "date": "Mar 2025 – present",
+      "title": "Postdoctoral Researcher · University of Alberta",
+      "description": "Department of Electrical and Computer Engineering. Advisor: Prof. Li Cheng."
+    },
+    {
+      "date": "Dec 2023 – Mar 2025",
+      "title": "Research Fellow · National University of Singapore",
+      "description": "Department of Electrical and Computer Engineering. Advisor: Prof. Shuzhi Sam Ge."
+    }
+  ],
+  "education": [
+    {
+      "date": "Sep 2019 – Jun 2023",
+      "title": "Ph.D. · Dalian University of Technology",
+      "description": "Signal and Information Processing. Advisor: Prof. Huchuan Lu."
+    },
+    {
+      "date": "Sep 2016 – Feb 2019",
+      "title": "M.Eng. · Tianjin University",
+      "description": "Computer Science and Technology. Advisor: Prof. Wei Feng."
+    },
+    {
+      "date": "Sep 2012 – Jun 2016",
+      "title": "B.Eng. · Chang’an University",
+      "description": "Internet of Things Engineering."
+    }
+  ],
+  "patents": [
+    {
+      "date": "Jun 2026",
+      "title": "一种基于LSTM的事件-图像去模糊方法",
+      "description": "CN117058043B · Granted",
+      "url": "https://patents.google.com/patent/CN117058043B/zh"
+    },
+    {
+      "date": "Jun 2025",
+      "title": "一种运动信息辅助的视觉单目标跟踪方法",
+      "description": "CN116309683B · Granted",
+      "url": "https://patents.google.com/patent/CN116309683B/zh"
+    },
+    {
+      "date": "Feb 2025",
+      "title": "图像处理方法和相关装置",
+      "description": "WO2025031424A1 · Published PCT application",
+      "url": "https://patents.google.com/patent/WO2025031424A1/en"
+    }
+  ],
+  "bio_links": {
+    "Prof. Li Cheng": "https://apps.ualberta.ca/directory/person/lcheng5",
+    "Prof. Shuzhi Sam Ge": "https://cde.nus.edu.sg/ece/staff/ge-shuzhi-sam/",
+    "Prof. Huchuan Lu": "https://faculty.dlut.edu.cn/huchuan_Lu/en/index.htm",
+    "Prof. Wei Feng": "https://cic.tju.edu.cn/faculty/fengwei/index.html",
+    "Vision and Learning Lab": "https://vision-and-learning-lab-ualberta.github.io/",
+    "University of Alberta": "https://www.ualberta.ca/",
+    "National University of Singapore": "https://www.nus.edu.sg/",
+    "Dalian University of Technology": "https://www.dlut.edu.cn/",
+    "Tianjin University": "https://www.tju.edu.cn/"
+  },
+  "bio_emphasis": [
+    "video perception",
+    "bio-inspired vision"
+  ],
+  "collaboration": {
+    "text": "I welcome research collaborations in video perception, multimodal learning, and event-based vision. Feel free to get in touch.",
+    "emphasis": [
+      "research collaborations"
+    ],
+    "links": {
+      "get in touch": "mailto:pz9@ualberta.ca"
+    }
+  },
+  "research": "My research focuses on video perception and bio-inspired vision, including multimodal object tracking, video segmentation, event-assisted image restoration, and sign language recognition and translation."
+}
