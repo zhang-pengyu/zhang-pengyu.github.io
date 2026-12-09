@@ -1,6 +1,6 @@
 # Pengyu Zhang · Academic Homepage
 
-单页学术主页：照片在左、个人简介在右，随后为 News、Publications、Awards、Academic Activity、Resources。论文支持主题筛选及年份倒序；Resources 仅展示 VTUAV、EvSign、Tracking Survey。另提供独立 CV 页。
+单页学术主页：照片在左、个人简介在右，随后为 News、Publications、Awards、Academic Activity、Resources。论文支持主题筛选及年份倒序；Resources 仅展示 VTUAV、EvSign、Tracking Survey。CV 链接直接打开 PDF，原 `/cv/` 地址保留跳转。
 
 本人已于 2026-12-07 确认发布，正式地址为 https://pengyuzhang.me/ 。后续修改仍先本地预览，确认后再发布。
 

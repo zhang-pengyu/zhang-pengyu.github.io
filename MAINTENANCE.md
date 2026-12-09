@@ -76,7 +76,7 @@
 
 编辑 `data/profile.json` 的 `bio` 段落、职位、单位、链接等。`bio` 用于照片右侧的经历介绍；`research` 用于下方通栏的研究方向，`collaboration` 紧随其后并与照片左边缘对齐；`links` 在页面中居中排列。照片路径由 `photo` 控制。替换为你授权公开的照片，建议使用 JPG / PNG / WebP。`updated` 填实际更新日期，格式为 `YYYY-MM-DD`。
 
-公开版只放你希望公开的学术信息。原始中文简历目前未直接上传；CV 页由学术内容自动生成。
+公开版只放你希望公开的学术信息。CV 按钮直接打开 `assets/academic-cv-en.pdf`，原 `/cv/` 地址也会跳转到该 PDF。更新简历时替换此文件，再运行构建并发布；不要把它改回自动生成的 HTML 简历。
 
 ## Awards / Academic Activity / Resources
 

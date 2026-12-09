@@ -238,14 +238,12 @@ def build():
     content += '<section class="page-section" id="academic-activity"><h2>Academic Activity</h2>' + activities_markup(activities) + '</section>'
     content += '<section class="page-section" id="resources"><h2>Resources</h2>' + resources_html + '</section>'
     write('index.html', shell(profile, profile['name'] + ' | Academic Homepage', content))
-    cv = f'<nav class="back-link"><a href="../">Home</a></nav><h1>{e(profile["name"])} <span lang="zh">{e(profile["chinese_name"])}</span></h1><p>{e(profile["title"])} · {e(profile["affiliation"])}</p><p>{links({k:v for k,v in profile["links"].items() if k != "CV"})}</p>'
-    for label, data in [('Appointments', profile['appointments']), ('Education', profile['education'])]:
-        cv += f'<section class="page-section"><h2>{label}</h2>{timeline(data, profile.get("bio_links"))}</section>'
-    cv += '<section class="page-section"><h2>Awards</h2>' + dated_rows(awards) + '</section>'
-    cv += '<section class="page-section"><h2>Academic Activity</h2>' + activities_markup(activities) + '</section>'
-    cv += '<section class="page-section"><h2>Patents</h2>' + timeline(profile['patents']) + '</section>'
-    cv += '<section class="page-section"><h2>Publications</h2>' + publication_markup(papers, topics, '../', False, 'cv-') + '</section>'
-    write('cv/index.html', shell(profile, 'Curriculum Vitae | ' + profile['name'], cv, '../', 'cv/'))
+    cv_path = profile['links']['CV']
+    cv_file = (ROOT / cv_path).resolve()
+    if not cv_path.endswith('.pdf') or not cv_file.is_relative_to(ROOT) or not cv_file.is_file():
+        raise ValueError('CV must point to an existing PDF inside the site folder')
+    cv_target = href('../' + cv_path)
+    write('cv/index.html', '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=' + cv_target + '"><title>Curriculum Vitae | ' + e(profile['name']) + '</title></head><body><p><a href="' + cv_target + '">Open CV (PDF)</a></p><p><a href="../">Return to homepage</a></p></body></html>\n')
     # Compatibility links point into the single-page homepage without duplicating content.
     for old, target in [('publications', 'publications'), ('publication', 'publications'), ('research', 'resources'), ('downloads', 'resources')]:
         write(old + '/index.html', '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=../#' + target + '"><title>Page moved</title></head><body><a href="../#' + target + '">Continue to ' + target + '</a></body></html>')

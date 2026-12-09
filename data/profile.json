@@ -6,7 +6,7 @@
   "affiliation_url": "https://www.ualberta.ca/",
   "department": "Department of Electrical and Computer Engineering",
   "photo": "assets/portrait.webp",
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "base_url": "https://pengyuzhang.me/",
   "indexing": true,
   "bio": [
@@ -18,7 +18,7 @@
     "Google Scholar": "https://scholar.google.ca/citations?hl=en&user=Crwb9IgAAAAJ&view_op=list_works",
     "GitHub": "https://github.com/zhang-pengyu",
     "LinkedIn": "https://www.linkedin.com/in/pengyuzhang-cs/",
-    "CV": "cv/"
+    "CV": "assets/academic-cv-en.pdf"
   },
   "appointments": [
     {
