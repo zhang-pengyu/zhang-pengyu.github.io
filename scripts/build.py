@@ -83,7 +83,7 @@ def rich_text(text, link_map=None, emphasis=None):
 
 def dated_rows(items, news_dates=False):
     return '<ul class="dated-list">' + ''.join(
-        '<li' + (f' data-news-month="{news_month(item["date"])}"' if news_dates else '') + '><span class="date">' + e(item['date']) + '</span><div>' + rich_text(item['text'], emphasis=item.get('emphasis'))
+        '<li' + (f' data-news-month="{news_month(item["date"])}"' if news_dates else '') + '><span class="date">' + e(item['date']) + '</span><div>' + rich_text(item['text'], link_map=item.get('inline_links'), emphasis=item.get('emphasis'))
         + (f'<span class="inline-links"> {links(item["links"])}</span>' if item.get('links') else '')
         + '</div></li>' for item in items) + '</ul>'
 

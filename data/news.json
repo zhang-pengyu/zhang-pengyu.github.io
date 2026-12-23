@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 2026",
+    "text": "We’re organizing a special issue of Sensors (JCR Q2, IF 4.0) titled “Recent Advances in Sensor-Based Object Tracking and Simultaneous Localization and Mapping.” If you’re interested in submitting a paper or serving on the editorial board, please contact me.",
+    "emphasis": [
+      "Sensors",
+      "Recent Advances in Sensor-Based Object Tracking and Simultaneous Localization and Mapping"
+    ],
+    "inline_links": {
+      "contact me": "mailto:pz9@ualberta.ca"
+    }
+  },
+  {
     "date": "Apr 2026",
     "text": "SAM-I2V++ is published in IEEE TPAMI.",
     "links": {

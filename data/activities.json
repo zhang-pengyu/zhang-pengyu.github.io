@@ -64,6 +64,11 @@
     "items": [
       {
         "date": "Guest Editor",
+        "text": "Sensors Special Issue: Recent Advances in Sensor-Based Object Tracking and Simultaneous Localization and Mapping.",
+        "links": {}
+      },
+      {
+        "date": "Guest Editor",
         "text": "Electronics special issue: Advanced Techniques and Applications of Visual Object Tracking.",
         "links": {}
       }
