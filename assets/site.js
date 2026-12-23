@@ -28,22 +28,32 @@ document.querySelectorAll('.publication-browser').forEach(browser => {
   });
 });
 
-// Keep the rolling year visible, supplementing with older entries to reach five.
+// Show published updates in one scrollable list.
 const newsToday = new Date();
 const newsCurrentMonth = newsToday.getFullYear() * 12 + newsToday.getMonth();
 const recentNews = document.querySelector('.recent-news .dated-list');
 const earlierNews = document.querySelector('#news .older-news');
 if (recentNews && earlierNews) {
-  const archive = earlierNews.querySelector('.dated-list');
+  const view = recentNews.parentElement;
+  const heading = document.querySelector('#news h2');
+  const hint = document.createElement('span');
+  hint.className = 'updates-hint';
+  hint.textContent = 'Scroll for more ↓';
+  heading.append(hint);
   const items = Array.from(document.querySelectorAll('#news [data-news-month]'))
+    .filter(item => Number(item.dataset.newsMonth) <= newsCurrentMonth)
     .sort((a, b) => Number(b.dataset.newsMonth) - Number(a.dataset.newsMonth));
-  const published = items.filter(item => Number(item.dataset.newsMonth) <= newsCurrentMonth);
-  const recentCount = published.filter(item => Number(item.dataset.newsMonth) >= newsCurrentMonth - 11).length;
-  const visibleCount = Math.max(5, recentCount);
-  published.forEach((item, index) => {
-    (index < visibleCount ? recentNews : archive).append(item);
-  });
-  earlierNews.hidden = published.length <= visibleCount;
+  recentNews.replaceChildren(...items);
+  earlierNews.hidden = true;
+  view.tabIndex = 0;
+  view.setAttribute('role', 'region');
+  view.setAttribute('aria-label', 'News');
+  function updateHint() {
+    hint.hidden = view.scrollTop + view.clientHeight >= view.scrollHeight - 1;
+  }
+  view.addEventListener('scroll', updateHint, {passive:true});
+  new ResizeObserver(updateHint).observe(recentNews);
+  updateHint();
 }
 
 // Native dialog keeps enlarged figures keyboard-accessible; links work without JS.

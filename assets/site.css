@@ -66,3 +66,12 @@ html.figure-viewer-open{overflow:hidden}
 @media(max-width:440px){.introduction-details .profile-links{column-gap:24px;row-gap:18px}}
 
 .publication-empty{font-size:14px;color:var(--muted);padding:20px 0;margin:0}
+
+@media screen {
+  #news h2 {display:flex;align-items:baseline;gap:16px}
+  .updates-hint {font:normal 13px Lato,sans-serif;color:#58677a;letter-spacing:normal}
+  .recent-news {max-height:10.3rem;overflow-y:auto;padding-right:10px;scrollbar-width:thin}
+  .recent-news:focus-visible {outline:2px solid var(--link);outline-offset:3px}
+  .recent-news li:last-child {margin-bottom:0}
+}
+@media print {.updates-hint{display:none}}
